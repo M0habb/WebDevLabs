@@ -1,0 +1,20 @@
+{
+  "name": "course-api",
+  "version": "1.0.0",
+  "description": "Udemy-style Course Management REST API using Express.js, MongoDB, Mongoose & Routers (CSE343 Lab 9)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "mongoose": "^8.13.2"
+  },
+  "devDependencies": {
+    "mongodb-memory-server": "^10.1.4"
+  }
+}
+
